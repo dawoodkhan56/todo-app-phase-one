@@ -1,0 +1,43 @@
+# Specification – Todo In-Memory Python Console App
+
+## Task Model
+Each task must have:
+- id (integer, auto-increment)
+- title (string, required)
+- description (string, optional)
+- completed (boolean, default false)
+
+## User Interactions
+The user interacts through a console menu:
+1. Add a new task
+2. View all tasks
+3. Update a task
+4. Delete a task
+5. Mark task complete/incomplete
+6. Exit application
+
+## Functional Requirements
+
+### Add Task
+- User enters title and optional description
+- Task is added to memory
+- Confirmation message is shown
+
+### View Tasks
+- Display all tasks
+- Show ID, title, completion status
+
+### Update Task
+- User provides task ID
+- User can update title and description
+
+### Delete Task
+- User provides task ID
+- Task is removed from memory
+
+### Mark Complete
+- User toggles completion status of a task
+
+## Error Handling
+- Invalid menu choices handled gracefully
+- Invalid task IDs show friendly error messages
